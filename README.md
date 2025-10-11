@@ -6,11 +6,11 @@ This repository contains a curated collection of my professional experiences, ca
 
 ##  Navigasi Portofolio
 
-- 📑 [Manual Testing](./Manual%20Testing.md)  📑 Manual Testing
+- [Manual Testing](./Manual%20Testing.md)  📑 Manual Testing
 
 Includes test cases, bug reports, and documentation of manual testing processes.
 
-- 🤖 [Automation Testing](./Automation%20Testing.md)   
+- [Automation Testing](./Automation%20Testing.md)   
   Contains automated testing scenarios and examples of framework usage.
 
 -  Khodam Generator Repository
