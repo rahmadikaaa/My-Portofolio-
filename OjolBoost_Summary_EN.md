@@ -5,15 +5,16 @@
 
 ---
 
-## 🤖 Core Focus
+## Core Focus
 - Predicting high-demand passenger areas (AI Hotspot).  
 - Recommending the best time and place to go online.  
 - Automated income and expense management.  
 - AI Assistant for quick question-and-answer interactions.  
+<img width="760" height="650" alt="image" src="https://github.com/user-attachments/assets/1cc11cd7-fffd-40fa-9425-dd301c61d4b5" />
 
 ---
 
-## 👨‍💻 Developer Role (ChatGPT)
+## Developer Role (ChatGPT)
 As the **AI Developer Assistant**, my role includes:
 - Designing the architecture and APIs.  
 - Integrating AI models and n8n automation.  
