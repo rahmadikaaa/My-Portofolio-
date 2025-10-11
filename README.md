@@ -1,42 +1,39 @@
 # Portofolio Quality Assurance - Rahmadika Tri Putera
-Dokumen ini dibuat sebagai respons terhadap lowongan **MIS QA Staff** di **PT Novell Pharmaceutical Laboratories**.  
-Portofolio ini mendemonstrasikan kemampuan saya dalam membuat **skenario pengujian**, **validasi data dengan SQL**, dan **analisis alur kerja**.
-
-Selamat datang di portofolio saya!  
-Repositori ini berisi kumpulan pengalaman, studi kasus, dan contoh pekerjaan saya sebagai **Quality Assurance (QA)** baik di bidang **Manual Testing** maupun **Automation Testing**.  
+Welcome to my portfolio!
+This repository contains a curated collection of my professional experiences, case studies, and sample works as a Quality Assurance (QA) specialist — covering both Manual Testing and Automation Testing disciplines.
 
 ---
 
 ##  Navigasi Portofolio
 
-- 📑 [Manual Testing](./Manual%20Testing.md)  
-  Berisi test case, bug report, dan dokumentasi proses pengujian manual.  
+- 📑 [Manual Testing](./Manual%20Testing.md)  📑 Manual Testing
 
-- 🤖 [Automation Testing](./Automation%20Testing.md)  
-  Berisi skenario uji otomatisasi, penggunaan framework.
+Includes test cases, bug reports, and documentation of manual testing processes.
 
-- 📝 [Portofolio Lama](./Portofolio%20Rahmadika)  
-  (Hanya catatan redirect, untuk menjaga link lama tetap aktif.)
+- 🤖 [Automation Testing](./Automation%20Testing.md)   
+  Contains automated testing scenarios and examples of framework usage.
 
-- [  https://github.com/rahmadikaaa/khodam_generator.git](https://github.com/rahmadikaaa/khodam_generator.git)
-
----
-
-## Ringkasan
-
-- **Keahlian Utama:**  
-  - Software Testing (Manual & Automation)  
-  - Test Case Design & Execution  
-  - Bug Reporting & Tracking  
-  - Automation Tools (Selenium, Python, n8n, Qxf2)  
-  - API Testing & Database Query  
-
-- **Tujuan Karier:**  
-  Mengembangkan diri sebagai QA Engineer yang tidak hanya memastikan kualitas perangkat lunak, tetapi juga mengoptimalkan proses testing melalui otomasi dan analitik data.  
+-  Khodam Generator Repository
+   Legacy Portfolio (A redirect note to maintain legacy links.)
+   [  https://github.com/rahmadikaaa/khodam_generator.git](https://github.com/rahmadikaaa/khodam_generator.git)
 
 ---
 
-## Kontak
+## Core Skills
+
+- Software Testing (Manual & Automation)
+- Test Case Design & Execution
+- Bug Reporting & Tracking
+- Automation Tools (Selenium, Python, n8n, Qxf2)
+
+API Testing & Database Querying
+
+- **Career Goals:**  
+  To grow as a QA Engineer who not only ensures software quality, but also improves testing efficiency through automation and data-driven analytics.
+
+---
+
+## Contact
 
 - 🌐 [LinkedIn](https://www.linkedin.com/in/rahmadikaaa)  
 - 💻 [GitHub](https://github.com/rahmadikaaa)  
