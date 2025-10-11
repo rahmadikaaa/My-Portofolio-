@@ -25,8 +25,7 @@ Includes test cases, bug reports, and documentation of manual testing processes.
 - Test Case Design & Execution
 - Bug Reporting & Tracking
 - Automation Tools (Selenium, Python, n8n, Qxf2)
-
-API Testing & Database Querying
+- API Testing & Database Querying
 
 - **Career Goals:**  
   To grow as a QA Engineer who not only ensures software quality, but also improves testing efficiency through automation and data-driven analytics.
@@ -35,6 +34,6 @@ API Testing & Database Querying
 
 ## Contact
 
-- 🌐 [LinkedIn](https://www.linkedin.com/in/rahmadikaaa)  
-- 💻 [GitHub](https://github.com/rahmadikaaa)  
-- 📧 rahmadika.triputera@gmail.com  
+-  [LinkedIn](https://www.linkedin.com/in/rahmadikaaa)  
+-  [GitHub](https://github.com/rahmadikaaa)  
+-  rahmadika.triputera@gmail.com  
