@@ -6,7 +6,7 @@ This repository contains a curated collection of my professional experiences, ca
 
 ##  Navigasi Portofolio
 
-- [Manual Testing](./Manual%20Testing.md)  📑 Manual Testing
+- [Manual Testing](./Manual%20Testing.md)  
 
 Includes test cases, bug reports, and documentation of manual testing processes.
 
